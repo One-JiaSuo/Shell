@@ -1,0 +1,34 @@
+name: bootstrap
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  expand:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Expand source archive
+        run: |
+          set -e
+          if [ ! -f shell-source.zip ]; then
+            echo "no archive"
+            exit 0
+          fi
+          unzip -q shell-source.zip -d _tree
+          rm -f _tree/shell-source.zip
+          mkdir -p .github/workflows
+          rm -f .github/workflows/bootstrap.yml
+          cp -a _tree/. .
+          rm -rf _tree shell-source.zip
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Import Shell v0.1.0 source tree" || echo "nothing to commit"
+          git push origin HEAD:main
