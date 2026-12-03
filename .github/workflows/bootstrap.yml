@@ -21,8 +21,7 @@ jobs:
           fi
           unzip -q shell-source.zip -d _tree
           rm -f _tree/shell-source.zip
-          mkdir -p .github/workflows
-          rm -f .github/workflows/bootstrap.yml
+          rm -rf _tree/.github/workflows
           cp -a _tree/. .
           rm -rf _tree shell-source.zip
       - name: Commit and push
