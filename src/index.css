@@ -1,0 +1,179 @@
+:root {
+  /* 终端区纯黑；窗框（侧栏/右栏/状态栏）抬一档，避免整窗一片死黑 */
+  --bg: #000000;
+  --bg-2: #0d0d0d;
+  --bg-3: #171717;
+  --border: #1a1a1a;
+  --text: #e6e6e6;
+  --text-dim: #999999;
+  --text-faint: #666666;
+  --ok: #5bbf87;
+  --fail: #d97a7a;
+  --run: #d9b25f;
+
+  /* 外壳控件的语义色（warp 基线）。换主题时由下方 html[data-theme] 覆盖 */
+  --text-strong: #ffffff; /* 悬停/激活时强调文字 */
+  --tint-rgb: 255, 255, 255; /* 叠加层基色：暗色主题为白、浅色主题为黑 */
+  --raised: #1c1c1c; /* 浮层实体：右键菜单/查找框/命令块工具条/浮标 */
+  --raised-2: #262626; /* 浮层按下态、活动窗格细框 */
+  --active-bg: #1f1f1f; /* 侧栏选中会话底 */
+  --chip: #2a2a2a; /* 滚动条滑块、开关关态轨道 */
+  --edge: #3a3a3a; /* 滚动条悬停、输入聚焦边框、会话状态点 */
+  --edge-hover: #4a4a4a; /* 卡片悬停边框、拖拽虚线 */
+  --border-strong: #333333; /* 幽灵按钮悬停、强边框 */
+  --invert-bg: #e6e6e6; /* 反色主按钮底、开态开关、选中描边 */
+  --invert-bg-hover: #ffffff;
+  --invert-bg-active: #cfcfcf;
+  --invert-fg: #000000; /* 反色按钮文字、开态开关滑块 */
+  --knob: #8f8f8f; /* 开关关态滑块 */
+  --knob-on: #000000;
+  --code-bg: #0b0b0b; /* 代码块底 */
+  --pane-close-bg: rgba(24, 24, 24, 0.88);
+  --pane-close-bg-hover: rgba(48, 48, 48, 0.95);
+  --mask: rgba(0, 0, 0, 0.55); /* 模态遮罩 */
+
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  font-size: 13px;
+  color: var(--text);
+  background: var(--bg);
+  color-scheme: dark;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 主题外壳色板：让标签栏/侧栏/设置/块面板跟随终端主题明暗。warp 由 :root 兜底 */
+html[data-theme="graphite"] {
+  --bg: #121417;
+  --bg-2: #0d0f12;
+  --bg-3: #1b1f24;
+  --border: #232830;
+  --text: #d9dde3;
+  --text-dim: #98a1ad;
+  --text-faint: #6b7480;
+  --text-strong: #ffffff;
+  --tint-rgb: 255, 255, 255;
+  --raised: #1f242a;
+  --raised-2: #2a3038;
+  --active-bg: #232931;
+  --chip: #2e343c;
+  --edge: #3a424c;
+  --edge-hover: #4a535f;
+  --border-strong: #333b45;
+  --invert-bg: #d9dde3;
+  --invert-bg-hover: #f2f4f6;
+  --invert-bg-active: #bcc3cc;
+  --invert-fg: #101317;
+  --knob: #88919c;
+  --knob-on: #101317;
+  --code-bg: #0e1013;
+  --pane-close-bg: rgba(24, 28, 33, 0.9);
+  --pane-close-bg-hover: rgba(52, 60, 70, 0.95);
+}
+
+html[data-theme="midnight"] {
+  --bg: #0b0f1a;
+  --bg-2: #080b13;
+  --bg-3: #161d2c;
+  --border: #1c2436;
+  --text: #cfd6e6;
+  --text-dim: #8b95ab;
+  --text-faint: #5d6880;
+  --text-strong: #ffffff;
+  --tint-rgb: 255, 255, 255;
+  --raised: #151c2b;
+  --raised-2: #1f2839;
+  --active-bg: #1a2233;
+  --chip: #222b3d;
+  --edge: #2c3750;
+  --edge-hover: #3a4762;
+  --border-strong: #28324a;
+  --invert-bg: #cfd6e6;
+  --invert-bg-hover: #eef1f8;
+  --invert-bg-active: #b3bdd2;
+  --invert-fg: #0a0e18;
+  --knob: #7c88a3;
+  --knob-on: #0a0e18;
+  --code-bg: #070a12;
+  --pane-close-bg: rgba(16, 21, 33, 0.9);
+  --pane-close-bg-hover: rgba(38, 48, 68, 0.95);
+}
+
+html[data-theme="daylight"] {
+  --bg: #fafafa;
+  --bg-2: #f2f3f5;
+  --bg-3: #e7e9ec;
+  --border: #dcdfe4;
+  --text: #24292f;
+  --text-dim: #57606a;
+  --text-faint: #8b949e;
+  --text-strong: #0b0f14;
+  --tint-rgb: 0, 0, 0;
+  --raised: #ffffff;
+  --raised-2: #e3e6ea;
+  --active-bg: #e2e5e9;
+  --chip: #d0d4da;
+  --edge: #b4bbc4;
+  --edge-hover: #9aa2ad;
+  --border-strong: #c4cad2;
+  --invert-bg: #24292f;
+  --invert-bg-hover: #323842;
+  --invert-bg-active: #0b0f14;
+  --invert-fg: #ffffff;
+  --knob: #ffffff;
+  --knob-on: #ffffff;
+  --code-bg: #f4f5f7;
+  --pane-close-bg: rgba(255, 255, 255, 0.92);
+  --pane-close-bg-hover: rgba(233, 235, 238, 0.96);
+  --mask: rgba(0, 0, 0, 0.3);
+  /* 浅底上状态色需压深一档，暗色基线那套会发虚（对比 3:1 左右） */
+  --ok: #1a7f37;
+  --fail: #cf222e;
+  --run: #9a6700;
+  color-scheme: light;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+select {
+  font-family: inherit;
+  font-size: 12px;
+  color: inherit;
+}
+
+/* 键盘导航时的可见焦点；鼠标点击不触发，不影响观感 */
+button:focus-visible,
+select:focus-visible,
+a:focus-visible,
+[tabindex]:focus-visible {
+  outline: 1.5px solid var(--text-dim);
+  outline-offset: 2px;
+}
+
+/* 对话框容器自身接收初始焦点，不需要外圈 */
+[role="dialog"]:focus {
+  outline: none;
+}
+
+/* 系统开启「减弱动效」时，动画与过渡全部瞬时完成 */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

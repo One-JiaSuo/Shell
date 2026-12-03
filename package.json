@@ -1,0 +1,37 @@
+{
+  "name": "warpkit",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Shell — 开源 Warp 风格终端，无账户、无登录、无遥测",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.13.0",
+    "@xterm/addon-fit": "0.12.0-beta.336",
+    "@xterm/addon-search": "0.17.0-beta.334",
+    "@xterm/addon-serialize": "^0.15.0-beta.334",
+    "@xterm/addon-unicode-graphemes": "0.5.0-beta.334",
+    "@xterm/addon-web-links": "0.13.0-beta.334",
+    "@xterm/addon-webgl": "0.20.0-beta.333",
+    "@xterm/xterm": "6.1.0-beta.340",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.0",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  }
+}
