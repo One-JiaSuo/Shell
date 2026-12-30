@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; style-src 'self' 'unsafe-inline'; frame-src 'none'; object-src 'none'; img-src 'self' data:; base-uri 'none'; form-action 'none'"
+    />
+    <title>toshell</title>
+    <link href="vendor/xterm.css" rel="stylesheet" />
+    <link href="app.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header id="top"></header>
+    <div id="desk">
+      <aside>
+        <div id="rail"></div>
+        <div class="filter">
+          <span id="lens"></span
+          ><input
+            id="filter"
+            placeholder="筛选名称或路径"
+            autocomplete="off"
+            spellcheck="false"
+          /><button id="cancelFilter" hidden>×</button>
+        </div>
+        <div id="tabs"></div>
+        <div id="bottom"></div>
+        <div id="grip"></div>
+      </aside>
+      <main>
+        <div id="find" hidden></div>
+        <div id="surface"></div>
+        <div id="inline" hidden></div>
+        <footer></footer>
+      </main>
+    </div>
+    <div id="suggest" hidden></div>
+    <div id="menu" hidden></div>
+    <div id="toast" hidden></div>
+    <dialog id="modal"></dialog>
+    <script src="vendor/lucide.js"></script>
+    <script src="vendor/xterm.js"></script>
+    <script src="vendor/addon-fit.js"></script>
+    <script src="vendor/addon-search.js"></script>
+    <script src="vendor/addon-web-links.js"></script>
+    <script src="core.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
